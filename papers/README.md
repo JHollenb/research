@@ -24,6 +24,7 @@ Suggested reading order: 1, 2, 3, then 4 as the methods companion, 5 for the the
 
 ## Supporting documents
 
+- [Research notes cited by Jacob’s Notebook](notebook-references.md)
 - [The Circuit That Survived Its Coordinates](../bfl/docs/certified-semantic-circuits/README.md): the certified distributed semantic route in FLUX.2 Klein 4B that paper 2 builds on.
 - [Evidence registry](evidence-registry/README.md): the claim ledger and the script that built it.
 - [Submission review, 2026-10-02](submission-review-2026-10-02.md) and its successor [2026-10-05](submission-review-2026-10-05.md): reviewer-style readiness assessments of the current manuscripts.
